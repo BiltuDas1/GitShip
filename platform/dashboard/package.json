@@ -12,7 +12,7 @@
   "dependencies": {
     "@material-design-icons/svg": "^0.14.15",
     "@tippyjs/react": "^4.2.6",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "framer-motion": "^12.43.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
